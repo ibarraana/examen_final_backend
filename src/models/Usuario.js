@@ -5,10 +5,9 @@ import { sequelize } from '../config/database.js'
 
 const Usuario = sequelize.define('Usuario', {
 
-  idUsuario: {
-    type: DataTypes.INTEGER,
-    primaryKey: true,
-    autoIncrement: true
+  nombre: {
+    type: DataTypes.STRING(25),
+    primaryKey: true
   },
   email: {
     type: DataTypes.STRING(30),
